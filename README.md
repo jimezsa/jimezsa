@@ -6,10 +6,6 @@ My background is in hardware/software system-level design, and previously develo
 
 📍 **Munich**
 
-> Selfmotivated.
->
-> Experimenting a lot with Agentic Engineering and tools like Codex, Claude Code, Gemini CLI and Cursor.
-
 ## Projects
 
 - 🐙 **[OpenColab](https://github.com/jimezsa/opencolab)** - Accelerating scientific discovery - multi AI agent research lab
